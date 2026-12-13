@@ -43,11 +43,11 @@ The BOPP film can go on any printed non woven bag, so BOPP bags come in the same
 | Type | What it is | Rate |
 |---|---|---|
 | [BOPP laminated bag with side panel](/products/digital-bopp/) | Stitched bag with a side panel (gusset), full colour print; also with a stick or zip closure | {{< product-rate "digital-bopp" >}} |
-| [BOPP digital handle bag](/products/digital-bopp-handle/) | Flat 15 × 17 inch bag with loop handles, no side panel | {{< product-rate "digital-bopp-handle" >}} |
+| [BOPP handle bag](/products/bopp-handle-3colour/) | Flat 13 × 18 or 15 × 18 inch bag with loop handles, no side panel | {{< product-rate "bopp-handle-3colour" >}} |
 | [Digital D-cut bag, BOPP finish](/products/digital-dcut/) | D-cut bag with a punched handle, full colour print under BOPP film; 13 × 19 and 16 × 19 inch | {{< product-rate "digital-dcut" "BOPP" >}} |
-| [BOPP D-cut bag, single colour](/products/dcut-bopp-single-color/) | D-cut bag with a one colour print under BOPP film | {{< product-rate "dcut-bopp-single-color" >}} |
+| [Jumbo stick bag](/products/jumbo-stick-bag/) | Large 21 × 19 inch BOPP bag with a full colour print and a stick handle | {{< product-rate "jumbo-stick-bag" >}} |
 
-The side-panel bag is the one most showrooms mean when they ask for a "BOPP bag". The D-cut versions cost less per bag and suit shops that hand out bags in larger numbers.
+The side-panel bag is the one most showrooms mean when they ask for a "BOPP bag". The D-cut and handle versions cost less per bag and suit shops that hand out bags in larger numbers.
 
 ## BOPP laminated vs normal non woven: the differences
 
@@ -94,7 +94,7 @@ Orders above ₹40,000 get a lower rate and orders below ₹20,000 a slightly hi
 
 {{< photo src="bopp-handle-bag.jpg" alt="Flat BOPP laminated digital handle bag with a full colour print and loop handles" caption="Our BOPP digital handle bag: a flat bag with loop handles, ₹17 against ₹15 for the normal version (10 October 2026 rates)." >}}
 
-If you do not need a side panel, the [BOPP digital handle bag](/products/digital-bopp-handle/) is a flat 15 × 17 inch bag with loop handles.
+If you do not need a side panel, the [BOPP handle bag](/products/bopp-handle-3colour/) is a flat 13 × 18 or 15 × 18 inch bag with loop handles, printed in up to three colours.
 
 ## Common questions
 

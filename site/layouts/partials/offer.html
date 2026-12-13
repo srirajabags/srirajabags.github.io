@@ -31,7 +31,14 @@
 {{- $b := dict "on" false -}}
 {{- with $s.Params.bioOffer }}{{ $u := time .until }}{{ if lt now.Unix $u.Unix }}{{ $b = dict "on" true "until" $u "p" . }}{{ end }}{{ end -}}
 
+{{- /* A standing promo line with no end date (params.promo: title, line,
+     short, link, cta). Shown only while neither dated offer runs. */ -}}
+{{- $pr := cond (or $d.on $b.on) false ($s.Params.promo | default false) -}}
+
 {{- if eq $part "head" -}}
+{{- if $pr }}
+<script>document.documentElement.classList.add("has-offer","has-offer-promo")</script>
+{{- end -}}
 {{- if or $d.on $b.on }}
 <script>(function(){var n=Date.now(),c=document.documentElement.classList,o={ {{- if $d.on }}dcut:{{ mul $d.until.Unix 1000 }}{{ end }}{{ if and $d.on $b.on }},{{ end }}{{ if $b.on }}bio:{{ mul $b.until.Unix 1000 }}{{ end -}} },k,m=0;for(k in o)if(n<o[k]){c.add("has-offer-"+k);m++}if(m)c.add("has-offer");if(m>1)c.add("has-offer-two")})();</script>
 {{- end -}}
@@ -57,6 +64,16 @@
 {{- $from := 0 -}}
 {{- with $prod }}{{ range .variants }}{{ with .rates }}{{ $r := index . 0 }}{{ if or (eq $from 0) (lt $r $from) }}{{ $from = $r }}{{ end }}{{ end }}{{ end }}{{ end -}}
 {{- $bc = dict "prod" $prod "id" $p.product "was" $p.was "from" $from "till" ($b.until.Format "2 Jan") -}}
+{{- end -}}
+
+{{- if and (eq $part "bar") $pr }}
+<div class="offer-bar">
+  <a class="ob-item ob-promo" href="{{ $pr.link | relURL }}">
+    <span class="offer-bar-tag">{{ $pr.tag }}</span>
+    <span class="offer-bar-text"><b class="ob-wide-b">{{ $pr.title }}</b><span class="ob-wide"> – {{ $pr.line }}</span><span class="ob-narrow">{{ $pr.short | safeHTML }}</span></span>
+    <span class="offer-bar-cta">{{ $pr.cta }} ›</span>
+  </a>
+</div>
 {{- end -}}
 
 {{- if and (eq $part "bar") (or $d.on $b.on) }}

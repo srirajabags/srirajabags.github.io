@@ -187,7 +187,7 @@
               {{ end }}
               {{ with .badges }}
               <span class="ct-badges">
-                {{ range . }}<span class="ct-badge">{{ . }}</span>{{ end }}
+                {{ range . }}<span class="ct-badge{{ if strings.Contains . "Off" }} is-off{{ end }}">{{ . }}</span>{{ end }}
               </span>
               {{ end }}
               {{ with .print }}<span class="ct-flag">{{ . }}</span>{{ end }}

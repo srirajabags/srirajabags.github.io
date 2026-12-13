@@ -109,18 +109,20 @@ disableKinds = ["taxonomy", "term"]
 # Note: these tables must stay last in [params] — any plain key written after a
 # TOML sub-table gets absorbed into that sub-table.
 
-# The running offer: a red bar above the navbar on every page, which opens a
-# dialog with the poster and the rate table (partials/offer.html). Shown only
-# until `until`. The build leaves it out once that has passed, and the page's
-# own clock hides it on the day too, because the site is only rebuilt on a
-# push (no nightly publish). Delete this table to take the offer down early.
+# Offer bar (partials/offer.html): add a [params.offer] table (until, products,
+# rates, compare, poster) and/or [params.bioOffer] here to show a time-limited
+# offer above the navbar. Removed 13 Dec 2026: the Dec 9 pricelist made the
+# lower "Challenge Rates" the normal prices, with no end date.
 #
-# The struck-out "was" rates are read from the catalog (the first product in
-# `products`), never typed here: a crossed-out price has to be the real one.
-# Since the 6 Nov 2026 pricelist the catalog has 240/250/260, the same as the
-# owner's poster. The poster's "15%" is rounded (the cuts are 14–15.4%), so
-# the page itself shows rates only, no percentage.
-# Owner's offer, 6 Nov 2026: single and double colour D-cut, 80 GSM, all sizes.
+# Standing promo line in the same red bar (owner, 13 Dec 2026), shown only
+# while no dated offer above runs. Delete this table to take it down.
+[params.promo]
+  tag = "Challenge Rates"
+  title = "Lowest Challenge Rates"
+  line = "discounts running now on all products"
+  short = "<b>Challenge Rates</b> · All bags discounted"
+  link = "/catalog/"
+  cta = "See rates"
 [params.searchAlias]
   # The short name buyers type into Google for a product, by Product_ID. When
   # set, it leads the product page's search title and description, e.g.
@@ -133,27 +135,6 @@ disableKinds = ["taxonomy", "term"]
   bio-ucut = "Bio Cover"
   # U-cut covers and U-cut bags: held back until the owner confirms their
   # details (24 Nov 2026).
-
-# Second offer in the same red bar: the Bio U-cut cover launch (owner, 26 Nov
-# 2026). Grist already holds the offer rates (180/188/195) as this product's
-# catalog rates, so the struck-out regular rates are written here, from the
-# owner's poster. Each offer has its own end date; the bar shows whichever are
-# still running and alternates between them on phones. Delete this table to
-# take it down early. After `until`, also put 240/250/260 back in Grist.
-[params.bioOffer]
-  until = "2027-01-30T23:59:59+05:30"
-  product = "bio-ucut"
-  was = [240, 250, 260]
-  poster = "images/offers/bio-ucut-launch-2026.jpg"
-
-[params.offer]
-  until = "2026-12-31T23:59:59+05:30"
-  products = ["dcut-single-color", "dcut-double-color"]
-  rates = [205, 215, 220]
-  # The regular rates of the other D-cut prints, shown under the offer row
-  # for comparison, from the catalog's Digital D-Cut (13x19) variants.
-  compare = "digital-dcut"
-  poster = "images/offers/dcut-offer-nov-2026.jpg"
 
 [params.address]
   primary = "office"

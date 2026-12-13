@@ -192,7 +192,9 @@ html.has-offer { --offer-h: 2.25rem; --nav-h: calc(4.5rem + var(--offer-h)); }
    so the header height never changes. The bio half is the poster's green. */
 .has-offer .offer-bar { display: flex; }
 .offer-bar .ob-item { display: none; flex: 1 1 0; min-width: 0; }
-.has-offer-dcut .offer-bar .ob-dcut, .has-offer-bio .offer-bar .ob-bio { display: flex; }
+.has-offer-dcut .offer-bar .ob-dcut, .has-offer-bio .offer-bar .ob-bio, .has-offer-promo .offer-bar .ob-promo { display: flex; }
+.ob-narrow { display: none; }
+@media (max-width: 600px) { .ob-promo .ob-narrow { display: inline; } .ob-promo .ob-wide-b { display: none; } }
 .offer-bar .ob-bio { background: #1d5e35; }
 .offer-bar .ob-new { color: #1d5e35; }
 .has-offer-two .offer-bar .ob-bio { border-left: 2px solid rgba(255,255,255,0.35); }
@@ -1238,6 +1240,7 @@ html:not(.js) .js-only { display: none !important; }
   padding: 0.3rem 0.45rem; border-radius: 4px;
 }
 .ct-badge { background: var(--navy); color: #fff; }
+.ct-badge.is-off { background: #d62839; }
 .ct-flag { position: absolute; bottom: 0.5rem; left: 0.5rem; background: rgba(255,255,255,0.94); color: var(--navy); }
 
 .ct-body { display: flex; flex-direction: column; gap: 0.45rem; padding: 0.75rem 0.8rem 0.8rem; flex: 1; }
@@ -1524,6 +1527,7 @@ html:not(.js) .js-only { display: none !important; }
   text-transform: uppercase; color: var(--ink-soft); margin: 0 0 0.6rem;
 }
 .ct-tag-badge { color: var(--navy) !important; }
+.ct-tag-badge.is-off { color: #d62839 !important; }
 
 /* Variant pickers. Choosing a size changes pcs/kg; choosing a GSM changes the
    rate — so these are the controls that make the numbers below them true. */

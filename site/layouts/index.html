@@ -100,7 +100,7 @@
                  look arbitrary. */}}
             {{ $show := "" }}
             {{ if in .badges $badge }}{{ $show = $badge }}{{ else if .badges }}{{ $show = index .badges 0 }}{{ end }}
-            {{ with $show }}<span class="ct-badges"><span class="ct-badge">{{ . }}</span></span>{{ end }}
+            {{ with $show }}<span class="ct-badges"><span class="ct-badge{{ if strings.Contains . "Off" }} is-off{{ end }}">{{ . }}</span></span>{{ end }}
             {{ if gt (len .imgs) 1 }}<span class="ct-flag rail-flag">{{ len .imgs }} photos</span>{{ end }}
           </span>
           <span class="rail-body">

@@ -70,7 +70,7 @@
         <p class="ct-tags">
           {{ with .bagType }}<span>{{ . }}</span>{{ end }}
           {{ with .print }}<span>{{ . }}</span>{{ end }}
-          {{ range .badges }}<span class="ct-tag-badge">{{ . }}</span>{{ end }}
+          {{ range .badges }}<span class="ct-tag-badge{{ if strings.Contains . "Off" }} is-off{{ end }}">{{ . }}</span>{{ end }}
         </p>
         <h1 class="pd-title">{{ $.Params.searchName | default .name }}</h1>
 
