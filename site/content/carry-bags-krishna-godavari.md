@@ -42,7 +42,7 @@ Every bag is printed with your shop name, in Telugu, English or both. Choose fro
 
 ## Rates
 
-> **Rates as published on 10 October 2026**, ex-factory, for 50% advance, before GST and freight: printed D-cut bags ₹245–₹266 per kg, handle bags ₹265–₹286 per kg, stitched bags with a side patty ₹11.50–₹28 per bag. The bigger your order, the lower the rate. [See today's rates for every bag and size →](/catalog/)
+> **Rates from our catalog today**, ex-factory, for 50% advance, before GST and freight: printed D-cut bags {{< product-rate "dcut-single-color" >}}, handle bags {{< product-rate "handle-single-color" >}}, stitched bags with a side patty {{< product-rate "stitching-single-color" >}}, plastic D-cut covers {{< product-rate "hm-plastic-dcut" >}}. The bigger your order, the lower the rate. [See today's rates for every bag and size →](/catalog/)
 
 The only extras are a one-time printing block charge (from ₹150), GST and freight to your town.
 
